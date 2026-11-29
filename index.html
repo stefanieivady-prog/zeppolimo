@@ -18,9 +18,7 @@
       position: relative;
     }
 
-    /* =========================================================
-       PRICKELNDE LIMONADE IM HINTERGRUND
-       ========================================================= */
+    /* PRICKELNDE LIMONADE IM HINTERGRUND */
 
     .bubbles {
       position: absolute;
@@ -58,19 +56,15 @@
         transform: translate3d(0, 0, 0) scale(.75);
         opacity: 0;
       }
-
       8% {
         opacity: .85;
       }
-
       45% {
         transform: translate3d(18px, -52vh, 0) scale(.92);
       }
-
       78% {
         opacity: .72;
       }
-
       100% {
         transform: translate3d(-12px, -115vh, 0) scale(1.08);
         opacity: 0;
@@ -116,9 +110,7 @@
     .bubble:nth-child(37) { left: 91%; width: 39px; height: 39px; animation-duration: 14s; animation-delay: -8s; }
 
 
-    /* =========================================================
-       ZEPPO HAUPTLOGO
-       ========================================================= */
+    /* ZEPPO HAUPTLOGO */
 
     .logo {
       position: absolute;
@@ -132,9 +124,7 @@
     }
 
 
-    /* =========================================================
-       HUND
-       ========================================================= */
+    /* HUND */
 
     .dog-wrap {
       position: absolute;
@@ -161,11 +151,9 @@
       0% {
         transform: translateY(0) rotate(-5deg) scale(1);
       }
-
       50% {
         transform: translateY(-28px) rotate(5deg) scale(1.04);
       }
-
       100% {
         transform: translateY(0) rotate(-2deg) scale(.99);
       }
@@ -185,50 +173,55 @@
     }
 
 
- /* =========================================================
-   ZEPPO COFFEE – LINKS OBEN
-   ========================================================= */
+    /* ZEPPO COFFEE – LINKS OBEN */
 
-.coffee-logo {
-  position: fixed;
-  left: 25px;
-  top: 25px;
-  width: 300px;
-  height: auto;
-  z-index: 2;
-}
+    .coffee-logo {
+      position: fixed;
+      left: 25px;
+      top: 25px;
+      width: 300px;
+      height: auto;
+      z-index: 2;
+    }
 
 
-/* =========================================================
-   ZEPPO FROMAGE – NEBEN COFFEE
-   ========================================================= */
+    /* ZEPPO FROMAGE – NEBEN COFFEE */
 
-.fromage-logo {
-  position: fixed;
-  left: 315px;
-  top: 25px;
-  width: 300px;
-  height: auto;
-  z-index: 2;
-}
+    .fromage-logo {
+      position: fixed;
+      left: 315px;
+      top: 25px;
+      width: 300px;
+      height: auto;
+      z-index: 2;
+    }
 
 
-/* =========================================================
-   COFFEE AWARD
-   ========================================================= */
+    /* ZEPPO RUMTOPP – SPIEGELBILDLICH ZU FROMAGE */
 
-.coffee-award {
-  position: fixed;
-  left: 120px;
-  top: 225px;
-  width: 110px;
-  height: auto;
-  z-index: 2;
-}
-    /* =========================================================
-       ZEPPO SPORT / ZEPPO BEER
-       DREHBARES LOGO LINKS UNTEN
-       ========================================================= */
+    .rumtopp-logo {
+      position: fixed;
+      right: 315px;
+      top: 25px;
+      width: 300px;
+      height: auto;
+      z-index: 2;
+    }
+
+
+    /* COFFEE AWARD */
+
+    .coffee-award {
+      position: fixed;
+      left: 120px;
+      top: 225px;
+      width: 110px;
+      height: auto;
+      z-index: 2;
+    }
+
+
+    /* ZEPPO SPORT / ZEPPO BEER */
 
     .sport-flip {
       position: fixed;
@@ -273,32 +266,25 @@
       0% {
         transform: rotateY(0deg);
       }
-
       35% {
         transform: rotateY(0deg);
       }
-
       45% {
         transform: rotateY(180deg);
       }
-
       80% {
         transform: rotateY(180deg);
       }
-
       90% {
         transform: rotateY(360deg);
       }
-
       100% {
         transform: rotateY(360deg);
       }
     }
 
 
-    /* =========================================================
-       Z-PHARMA – RECHTS OBEN
-       ========================================================= */
+    /* Z-PHARMA – RECHTS OBEN */
 
     .pharma-logo {
       position: fixed;
@@ -310,9 +296,7 @@
     }
 
 
-    /* =========================================================
-       ZEPPOMEDICA – RECHTS UNTEN
-       ========================================================= */
+    /* ZEPPOMEDICA – RECHTS UNTEN */
 
     .zeppomedica-logo {
       position: fixed;
@@ -324,42 +308,39 @@
     }
 
 
-    /* =========================================================
-       HANDY
-       ========================================================= */
+    /* HANDY */
 
     @media (max-width: 600px) {
-
-      /* Hauptlogo */
 
       .logo {
         width: 72vw;
         top: 52%;
       }
 
+      .coffee-logo {
+        position: fixed;
+        left: 25px;
+        top: 25px;
+        width: 230px;
+        height: auto;
+        z-index: 2;
+      }
 
-      /* Coffee */
+      .fromage-logo {
+        position: fixed;
+        left: 265px;
+        top: 25px;
+        width: 230px;
+        height: auto;
+        z-index: 2;
+      }
 
-.coffee-logo {
-  position: fixed;
-  left: 25px;
-  top: 25px;
-  width: 230px;
-  height: auto;
-  z-index: 2;
-}
-
-.fromage-logo {
-  position: fixed;
-  left: 265px;
-  top: 25px;
-  width: 230px;
-  height: auto;
-  z-index: 2;
-}
-
-
-      /* Award */
+      .rumtopp-logo {
+        right: 10px;
+        top: 145px;
+        width: 30vw;
+        max-width: 125px;
+      }
 
       .coffee-award {
         left: 9vw;
@@ -367,18 +348,12 @@
         width: 58px;
       }
 
-
-      /* Pharma */
-
       .pharma-logo {
         right: 10px;
         top: 10px;
         width: 30vw;
         max-width: 125px;
       }
-
-
-      /* Sport / Beer */
 
       .sport-flip {
         left: 10px;
@@ -389,18 +364,12 @@
         max-height: 160px;
       }
 
-
-      /* Medica */
-
       .zeppomedica-logo {
         right: 10px;
         bottom: 10px;
         width: 39vw;
         max-width: 160px;
       }
-
-
-      /* Hund */
 
       .dog-wrap {
         width: clamp(80px, 24vw, 125px);
@@ -411,31 +380,24 @@
         0% {
           transform: translate(2vw, 70vh) scaleX(1);
         }
-
         12% {
           transform: translate(18vw, 60vh) scaleX(1);
         }
-
         28% {
           transform: translate(48vw, 72vh) scaleX(1);
         }
-
         42% {
           transform: translate(68vw, 52vh) scaleX(1);
         }
-
         50% {
           transform: translate(68vw, 52vh) scaleX(-1);
         }
-
         64% {
           transform: translate(52vw, 27vh) scaleX(-1);
         }
-
         80% {
           transform: translate(22vw, 35vh) scaleX(-1);
         }
-
         100% {
           transform: translate(2vw, 70vh) scaleX(-1);
         }
@@ -443,9 +405,7 @@
     }
 
 
-    /* =========================================================
-       BARRIEREFREIHEIT
-       ========================================================= */
+    /* BARRIEREFREIHEIT */
 
     @media (prefers-reduced-motion: reduce) {
 
@@ -469,13 +429,9 @@
   </style>
 </head>
 
-
 <body>
 
-
-  <!-- =======================================================
-       BLÄSCHEN
-       ======================================================= -->
+  <!-- BLÄSCHEN -->
 
   <div class="bubbles" aria-hidden="true">
 
@@ -520,9 +476,7 @@
   </div>
 
 
-  <!-- =======================================================
-       HAUPTLOGO
-       ======================================================= -->
+  <!-- HAUPTLOGO -->
 
   <img
     class="logo"
@@ -530,9 +484,7 @@
     alt="Zeppolimo Logo mit Hinky und Pinky">
 
 
-  <!-- =======================================================
-       ZEPPO COFFEE
-       ======================================================= -->
+  <!-- ZEPPO COFFEE -->
 
   <img
     src="zeppo-coffee-logo.png"
@@ -540,9 +492,7 @@
     class="coffee-logo">
 
 
-  <!-- =======================================================
-       ZEPPO FROMAGE
-       ======================================================= -->
+  <!-- ZEPPO FROMAGE -->
 
   <img
     src="zeppo-fromage-logo.png"
@@ -550,9 +500,15 @@
     class="fromage-logo">
 
 
-  <!-- =======================================================
-       COFFEE AWARD
-       ======================================================= -->
+  <!-- ZEPPO RUMTOPP -->
+
+  <img
+    src="Zeppo%20Rumtopp%20%E2%80%93%20Norwegische%20Beerentradition.png"
+    alt="Zeppo Rumtopp"
+    class="rumtopp-logo">
+
+
+  <!-- COFFEE AWARD -->
 
   <img
     src="coffe-award-2026.png"
@@ -560,10 +516,7 @@
     class="coffee-award">
 
 
-  <!-- =======================================================
-       ZEPPO SPORT / ZEPPO BEER
-       VORDER- UND RÜCKSEITE
-       ======================================================= -->
+  <!-- ZEPPO SPORT / ZEPPO BEER -->
 
   <div
     class="sport-flip"
@@ -586,9 +539,7 @@
   </div>
 
 
-  <!-- =======================================================
-       Z-PHARMA
-       ======================================================= -->
+  <!-- Z-PHARMA -->
 
   <img
     src="z-pharma-logo.png"
@@ -596,9 +547,7 @@
     class="pharma-logo">
 
 
-  <!-- =======================================================
-       ZEPPOMEDICA
-       ======================================================= -->
+  <!-- ZEPPOMEDICA -->
 
   <img
     src="zeppomedica-logo.png"
@@ -606,9 +555,7 @@
     class="zeppomedica-logo">
 
 
-  <!-- =======================================================
-       HUND
-       ======================================================= -->
+  <!-- HUND -->
 
   <div
     class="dog-wrap"
@@ -620,7 +567,6 @@
       alt="">
 
   </div>
-
 
 </body>
 </html>
