@@ -197,16 +197,17 @@
     }
 
 
-    /* ZEPPO RUMTOPP – SPIEGELBILDLICH ZU FROMAGE */
+  /* ZEPPO RUMTOPP / ZEPPO NISSE */
 
-    .rumtopp-logo {
-      position: fixed;
-      right: 255px;
-      top: 25px;
-      width: 300px;
-      height: auto;
-      z-index: 2;
-    }
+.rumtopp-logo {
+  position: fixed;
+  right: 255px;
+  top: 25px;
+  width: 300px;
+  aspect-ratio: 1 / 1;
+  z-index: 2;
+  perspective: 1200px;
+}
 
 
     /* COFFEE AWARD */
@@ -500,12 +501,26 @@
     class="fromage-logo">
 
 
-  <!-- ZEPPO RUMTOPP -->
+<!-- ZEPPO RUMTOPP / ZEPPO NISSE -->
 
-  <img
-    src="Zeppo%20Rumtopp%20%E2%80%93%20Norwegische%20Beerentradition.png"
-    alt="Zeppo Rumtopp"
-    class="rumtopp-logo">
+<div class="rumtopp-logo"
+     aria-label="Zeppo Rumtopp und Zeppo Nisse">
+
+  <div class="sport-flip-inner">
+
+    <img
+      src="Zeppo%20Rumtopp%20%E2%80%93%20Norwegische%20Beerentradition.png"
+      alt="Zeppo Rumtopp"
+      class="sport-logo front">
+
+    <img
+      src="zeppo-nisse-transparent.png"
+      alt="Zeppo Nisse"
+      class="sport-logo back">
+
+  </div>
+
+</div>
 
 
   <!-- COFFEE AWARD -->
